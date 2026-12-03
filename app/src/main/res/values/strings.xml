@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">NexusHID</string>
+    <string name="accessibility_service_label">NexusHID Puntero Híbrido y Perfiles</string>
+    <string name="accessibility_service_description">Proyecta un halo visual o puntero láser sobre el cursor, cambia perfiles automáticamente según la aplicación activa y ejecuta gestos o acciones globales asignadas a los botones del ratón. No lee contraseñas ni contenido de pantalla.</string>
+    <string name="notification_channel_telemetry_name">Telemetría Bluetooth</string>
+    <string name="notification_channel_telemetry_desc">Monitoreo en vivo de batería y estado de conexión de periféricos HID</string>
+    <string name="notification_channel_alerts_name">Alertas de Batería Baja</string>
+    <string name="notification_channel_alerts_desc">Avisos cuando un periférico inalámbrico baja del umbral de batería configurado</string>
+    <string name="hero_banner_desc">Ilustración de estación de ratón inalámbrico NexusHID</string>
+</resources>

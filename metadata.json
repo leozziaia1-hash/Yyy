@@ -1,0 +1,6 @@
+{
+  "name": "NexusHID",
+  "description": "Gestor avanzado de periféricos Bluetooth HID: detección de ratones, telemetría de batería en vivo, punteros híbridos, mapeo de botones y perfiles locales por app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
